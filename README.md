@@ -371,6 +371,7 @@ Reinforcement Learning | Wheel-leg | 2023 | ICRA | [Link](https://www.youtube.co
 
 | Algorithm | Date | Publication | Paper Link | Code |
 | --- | --- | --- | --- | --- |
+| BotsTest AI Lab: Browser MuJoCo 4.2.0 WASM & Rapier3D Robotics Simulation Workbench (74 Menagerie Robots, Navigation & 3-Tier Tasks) | 2026 | Web Workbench | [Website](https://ai.botstest.com/) | - |
 | RFUniverse: A Multiphysics Simulation Platform for Embodied AI | 2023 | arxiv | [Link](https://arxiv.org/abs/2202.00199) | [Code](https://github.com/robotflow-initiative/rfuniverse) |
 
 ## Call for Cooperators: Join Us in Advancing Embodied Navigation Research
